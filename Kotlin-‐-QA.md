@@ -5,9 +5,9 @@
 MutableStateOf()
 mutableIntStateOf()
 ```
-* Jetpack Compose -> Declarative and Composable approach
-* Redux/Flux -> Unidirectional Architecture Manage Store
-* Clear Architecture -> Separation of Concern, UI & Business Logic Isolated
+:point_right: Jetpack Compose -> Declarative and Composable approach
+:point_right: Redux/Flux -> Unidirectional Architecture Manage Store
+:point_right: Clear Architecture -> Separation of Concern, UI & Business Logic Isolated
 
 ***
 **Functional Programming**
@@ -16,8 +16,7 @@ mutableIntStateOf()
  //OR
  var coffeCount by remember { mutableSateOf(0) }
 ```
-* remember savable -> saved in Bundle
-*
+:point_right: remember savable -> saved in Bundle
 
-* Kotlin type **infer**
+:point_right: Kotlin type **infer**
 
