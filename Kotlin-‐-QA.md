@@ -1,4 +1,3 @@
 **Jetpack Compose**
-
-> * Redraw mean recompose
+* Redraw mean recompose
 
