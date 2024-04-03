@@ -48,7 +48,7 @@ suspend fun functionName(parameters: Type): ReturnType {
  }
  val b = newFixedThreadPoolContent()
 ```
-:point_right: **Dispatcher.Default, Dispatcher.IO, Dispatcher.Main, Dispatcher.Undefined**, 
+:point_right: **Dispatcher.Default, Dispatcher.IO, Dispatcher.Main, Dispatcher.Undefined** 
 
 
 
