@@ -17,6 +17,11 @@
 :point_right: **Suspending Functions**:
 
 ```kotlin
+/**
+ * In Kotlin, a suspend function is a function that is capable of being paused and resumed at a later time. 
+ * It's an essential part of Kotlin's coroutine feature, which provides a way to write asynchronous, 
+ * non-blocking code in a more sequential and readable style.
+ */
 suspend fun functionName(parameters: Type): ReturnType {
     // Function body
 }
