@@ -47,6 +47,13 @@ fun main() {
 }
 ```
 
+:point_right: Kotlin Class Header
+```kotlin
+class Person(val name: String, var age: Int) {
+    // Class members and methods go here
+}
+```
 
+:point_right: init block run করে object creation এর সময়। 
 
 
