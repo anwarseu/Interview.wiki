@@ -8,6 +8,7 @@ mutableIntStateOf()
 :point_right: Jetpack Compose -> Declarative and Composable approach
 
 :point_right: Redux/Flux -> Unidirectional Architecture Manage Store
+
 :point_right: Clear Architecture -> Separation of Concern, UI & Business Logic Isolated
 
 ***
