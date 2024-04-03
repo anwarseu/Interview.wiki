@@ -6,5 +6,6 @@
 
 :point_right: asynchronous/non blocking programming
 
-:point_right: async [wait for result and return **Deferred**]
+:point_right: async [wait for result and return **Deferred<T>**]
+
 :point_right: launch [fire and forget return Job]
