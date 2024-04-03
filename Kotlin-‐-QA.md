@@ -18,7 +18,7 @@ mutableIntStateOf()
  //OR
  var coffeCount by remember { mutableSateOf(0) }
 ```
-:point_right: remember savable -> saved in Bundle
+:point_right: **remember** savable -> saved in Bundle
 
 :point_right: Kotlin type **infer**
 
