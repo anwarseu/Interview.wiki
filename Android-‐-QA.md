@@ -1,5 +1,8 @@
 ![Android-system-architecture](https://github.com/anwarseu/Interview/assets/16984558/831b49ab-a0a1-40ca-b618-9bf543e31fdd)
 
+![fragment-view-lifecycle](https://github.com/anwarseu/Interview/assets/16984558/0cc00b80-22b5-4b9a-a0fc-9b3cf7a600fe)
+
+
 :point_right: **ViewModel:** Part of Android Architectural Component.
 
 :point_right: **TOML:** Tom's Obvious Minimal Language.
