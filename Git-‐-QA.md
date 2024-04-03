@@ -1,4 +1,4 @@
-# Cherry Pick: 
+# Cherry Pick 
 ধরেন অনেক সময় আমাদের যদি কোন Bug আসে তাহলে আমরা প্রথমে master branch এই কাজ শুরু করে দেই এবং যদি আমরা master এ commit করে ফেলি যেমনঃ 
 1. git add  .
 2. git commit -m "----" 
