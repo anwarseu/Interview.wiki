@@ -1,1 +1,19 @@
 ![Android-system-architecture](https://github.com/anwarseu/Interview/assets/16984558/831b49ab-a0a1-40ca-b618-9bf543e31fdd)
+
+:point_right: **ViewModel:** Part of Android Architectural Component.
+
+:point_right: **TOML:** Tom's Obvious Minimal Language.
+
+:point_right: Kotlin main goal writing concise.
+
+:point_right: **Functional Interface:** যদি একটা Interface এ যদি একটা abstract method থাকে তাহলে এইটাকে Functional Interface কে বলে। 
+
+:point_right: **SAM:** Single Abstract Method.
+
+:point_right: **Sealed Class:** itself abstract class as a result can't be instantiated directly.
+
+:point_right: **Navigation in Compose:** NavHost, NavGraph, NavController
+
+:point_right: **Scope Function: let, run, with, also, apply** 
+* Sole purpose is to execute a block of code within the content of an object.
+* Give us more concise and readable consent.
