@@ -30,4 +30,10 @@
    run, with, apply { this ->
 
    }  
+   // Kotlin Reflection:
+   // Function and Property First Class citizen in kotlin.
+
+   //invoke() mean explicitly call method
+
+   val c = MyClass::class //Class literal.
 ```
