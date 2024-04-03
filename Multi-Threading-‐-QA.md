@@ -26,3 +26,15 @@ suspend fun functionName(parameters: Type): ReturnType {
     // Function body
 }
 ```
+
+:point_right: **Coroutines Scope** [Lifetime and Context of Coroutines]
+
+:point_right: **Global Scope:** Independence and Lifetime of application.
+
+:point_right: **Coroutines Scope:** is a custom scope that can be created to manage group of coroutines.
+
+:point_right: **Main Scope:** is a predefined coroutine scope specially designed for Android application that associated with ViewModel/Activity/Fragment it automatically cancelled when ViewModel/Activity/Fragment lifecycle is destroyed.
+
+:point_right: **Exception Handling**:
+
+:point_right: **Cancellation and Timeouts**:
