@@ -22,3 +22,9 @@ mutableIntStateOf()
 
 :point_right: Kotlin type **infer**
 
+:point_right: Kotlin does't have ternary operator
+
+:point_right: Elvis Operator
+```kotlin
+u? ?:0
+```
