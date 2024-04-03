@@ -17,3 +17,17 @@
 :point_right: **Scope Function: let, run, with, also, apply** 
 * Sole purpose is to execute a block of code within the content of an object.
 * Give us more concise and readable consent.
+
+```kotlin
+   Object.scopeFunction{ this -> //mean context of the object
+          
+   }
+   let, run, with = return result
+   also, apply = return object
+   let, also { it ->
+
+   }
+   run, with, apply { this ->
+
+   }  
+```
