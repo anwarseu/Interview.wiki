@@ -12,9 +12,9 @@
 
 **Coroutines Building Block:** 
 
-:point_right: Coroutines Builders: launch, async, runBlocking
+:point_right: **Coroutines Builders**: launch, async, runBlocking
 
-:point_right: Suspending Functions:
+:point_right: **Suspending Functions**:
 
 ```kotlin
 suspend fun functionName(parameters: Type): ReturnType {
