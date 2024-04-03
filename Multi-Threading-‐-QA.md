@@ -38,3 +38,18 @@ suspend fun functionName(parameters: Type): ReturnType {
 :point_right: **Exception Handling**:
 
 :point_right: **Cancellation and Timeouts**:
+
+:point_right: **Context and Dispatcher**:
+
+```kotlin
+ val a = newSingleThreadContent("CustomeThread")
+ launch(a){
+  //run
+ }
+ val b = newFixedThreadPoolContent()
+```
+:point_right: **Dispatcher.Default, Dispatcher.IO, Dispatcher.Main, Dispatcher.Undefined**, 
+
+
+
+
