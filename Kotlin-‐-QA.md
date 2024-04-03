@@ -1,5 +1,5 @@
 **Jetpack Compose**
-* Redraw mean recompose
+:point_right: Redraw mean recompose
 ```kotlin
 MutableStateOf()
 mutableIntStateOf()
@@ -16,5 +16,7 @@ mutableIntStateOf()
  var coffeCount by remember { mutableSateOf(0) }
 ```
 * remember savable -> saved in Bundle
+*
+
 * Kotlin type **infer**
 
