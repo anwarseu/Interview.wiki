@@ -26,5 +26,27 @@ mutableIntStateOf()
 
 :point_right: Elvis Operator
 ```kotlin
-u? ?:0
+u ?:0
 ```
+
+:point_right: Kotlin Higher Order Function
+```kotlin
+fun operationOnNumbers(a: Int, b: Int, operation: (Int, Int) -> Int): Int {
+    return operation(a, b)
+}
+
+fun main() {
+    val sum = operationOnNumbers(5, 3) { x, y -> x + y }
+    println("Sum: $sum")
+
+    val difference = operationOnNumbers(5, 3) { x, y -> x - y }
+    println("Difference: $difference")
+
+    val product = operationOnNumbers(5, 3) { x, y -> x * y }
+    println("Product: $product")
+}
+```
+
+
+
+
