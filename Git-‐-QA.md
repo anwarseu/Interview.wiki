@@ -11,3 +11,10 @@
 4. git cherry-pick [commit ID] দিবো এখানে 
 * একটা commit back এ যদি যেতে চাই :
 * git reset --hard HEAD~1
+
+# Rebase
+মনে করি, remote কিছু code change হয়েছে যা আমার local এ নাই এমতাবস্থায় যদি আমি কোন কিছু push করতে চাই তাহলে error show করবে। 
+সেক্ষেত্রে আমরা Rebase ব্যবহার করতে পারি। 
+1. git pull --rebase origin main
+তারপর git commit করে। 
+git push করতে হবে।  
