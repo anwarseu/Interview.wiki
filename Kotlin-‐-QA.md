@@ -54,6 +54,6 @@ class Person(val name: String, var age: Int) {
 }
 ```
 
-:point_right: init block run করে object creation এর সময়। 
+:point_right: **init** block run করে object creation এর সময়। 
 
 
