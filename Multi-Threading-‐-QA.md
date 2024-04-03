@@ -58,3 +58,7 @@ suspend fun functionName(parameters: Type): ReturnType {
 
 :point_right: **Parent-Child Relation:** When parent job cancelled child automatically cancelled.
 
+
+![thread_pool_diagram](https://github.com/anwarseu/Interview/assets/16984558/c9350e7d-0035-467a-a4d4-8d683f3e1e1e)
+
+![thread_pool](https://github.com/anwarseu/Interview/assets/16984558/f2072e57-128b-44f4-b3b1-cc5f75010ccc)
