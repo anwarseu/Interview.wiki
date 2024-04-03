@@ -50,6 +50,11 @@ suspend fun functionName(parameters: Type): ReturnType {
 ```
 :point_right: **Dispatcher.Default, Dispatcher.IO, Dispatcher.Main, Dispatcher.Undefined** 
 
+:point_right: **Job:** that represent a single unit of work that can be cancelled or completed. 
 
+:point_right: **Job.cancel():** CancellationException
 
+:point_right: **Job.join():** wait for a coroutine to complete.
+
+:point_right: **Parent-Child Relation:** When parent job cancelled child automatically cancelled.
 
