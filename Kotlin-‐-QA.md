@@ -77,9 +77,7 @@ class Person(val name: String, var age: Int) {
 :point_right: **open:** open modifier আমরা ব্যবহার করতে পারি kotlin এর class, function, variable এ। kotlin এর সকল class by default final কেবল মাত্র open দিলেই সেই class কে আমরা extention/inherit করতে পারবো।**function** এর সাথে open দিলে আমরা সেই function কে override করতে পারবো। এবং **variable** এর সাথে open দিলে আমরা সেই variable কে override করতে পারবো।  
 
 :point_right: **lateinit vs lazy:** 
-**lateinit** মানে আমরা পরে initialize করতে পারবো। lateinit variable এ একটা property আছে isInitialized পরে আমরা এইটা check করে ঐ variable টা ব্যবহার করতে পারি। 
-* lateinit only possible with var.
-* can only used with non-nullable variable.
-* কেবল ব্যবহারের পূর্বে আমাদের দেখে নিতে হবে যে variable টা initialized কিনা ?
+
+**lateinit** মানে আমরা পরে initialize করতে পারবো। lateinit variable এ একটা property আছে isInitialized পরে আমরা এইটা check করে ঐ variable টা ব্যবহার করতে পারি। * lateinit only possible with var.* can only used with non-nullable variable.* কেবল ব্যবহারের পূর্বে আমাদের দেখে নিতে হবে যে variable টা initialized কিনা ?
 
 
