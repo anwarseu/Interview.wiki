@@ -92,5 +92,5 @@ class Person(val name: String, var age: Int) {
 :point_right: **Multiplatform Work:** 
 
 > Shared Business Logic Kotlin 
-> > ss
-> > ss
+|_ .jar
+|_ .framework
