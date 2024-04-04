@@ -88,3 +88,9 @@ class Person(val name: String, var age: Int) {
 :point_right: **Dex File** classes.dex one dex file can have maximum of 64k->65536 methods. minimum 21 SDK হলে default ই enabled থাকে multidex.
 
 **Dis Advantage** 1. First time app launching 2. Some time found no class depth found error throw করে। 3. এর মানে হচ্ছে আমাদের দরকারী class first or primary dex file এ নাই।  
+
+:point_right: **Multiplatform Work:** 
+
+> Shared Business Logic Kotlin 
+> > ss
+> > ss
