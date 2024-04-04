@@ -92,5 +92,41 @@ class Person(val name: String, var age: Int) {
 :point_right: **Multiplatform Work:** 
 
 > Shared Business Logic Kotlin 
-> > .jar
-> > .framework
+> > .jar (android)
+> > .framework (iOS)
+iOS don't have JVM in that case kotlin code must be converted to the source code [source code works on iOS] that goes inside the framework.
+**How convert kotlin code to source code?**
+* **Frontend: ** It convert the kotlin code into the IR (Intermediate Representation)
+* **Backend: ** It convert IR to native code because kotlin/native infrastructure build by jet brain.
+* **LLVM: ** এর কাজ হচ্ছে IR (Intermediate Representation) থেকে native on executable code এ convert করা। 
+* ** Kotlin Code ----(Done by Frontend)----> IR ----(Done by Backend)----> Machine Executable Native Code ** 
+
+:point_right: **What is ViewModel:** ViewModel is that holds the state of UI and it expose the state to the UI. also the ViewModel class encapsulate business logic.সাধারণত আমরা business logic লেখি data layer এ তবে যদি দুইটা Data Source থাকে যেমন: remote, local সেক্ষেত্রে business logic আমরা ViewModel এ লেখি। 
+1. ViewModel persists the state during the configuration.
+2. Configuration changes.
+3. lifecycle awareness.
+4. ViewModel তখনই destroy হবে যখন তার owner destroy হবে।
+
+:point_right: **Is it possible to force garbage collection in Android?** **No,** We can ask but it's not grantee to do it.
+
+:point_right: **init block:** primary constructor don't have anything to run the code block. init block called immediately after the primary constructor called and then called secondary constructor.
+
+:point_right: **@JvmField** Actually, Give to java field instead of field get/set.
+
+:point_right: **launchMode="SingleTask"** এর মানে হচ্ছে একবার instance create করে থাকলে পরবর্তীতে আবার যদি একই instance create করতে চাই তাহলে previous এর top গুলো clear হয়ে যাবে।   
+* A --> B --> C --> D --> E --> C 
+* A --> B --> C
+
+:point_right: ** Different Between == vs ===**
+* == check the **equals** that internally implemented.
+* === check both object is same object reference or not?
+
+:point_right: **@JvmOverloads** Kotlin এ default parameter support করে কিন্তু তা java তে support করে না। সেক্ষেত্রে kotlin এ default object create করতে চাইলে এবং তা java তে ব্যবহার করতে চাইলে @JvmOverloads ব্যবহার করতে পারি। 
+
+:point_right: onDestroy() method we can called directly when we call finish() in onCreate().
+
+:point_right: **Background:** এইটা ততক্ষন চলবে যতক্ষন app চলবে। এইটা তখনই terminate হয়ে যাবে যখন app terminate হয়ে যাবে। 
+
+:point_right: **Forground:** এইটা app terminate হয়ে গেলেও service টা চলবে। 
+
+:point_right: **Bound:** এইটা ততক্ষন চলবে যখন তার সাথে bind component টা alive থাকবে। 
