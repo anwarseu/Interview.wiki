@@ -80,4 +80,6 @@ class Person(val name: String, var age: Int) {
 
 **lateinit** মানে আমরা পরে initialize করতে পারবো। lateinit variable এ একটা property আছে isInitialized পরে আমরা এইটা check করে ঐ variable টা ব্যবহার করতে পারি। 1. lateinit only possible with var. 2. can only used with non-nullable variable. 3. কেবল ব্যবহারের পূর্বে আমাদের দেখে নিতে হবে যে variable টা initialized কিনা ?
 
+**lazy** আমরা একটা class এর ভিতরে আরেকটা object create করলাম এখন parent class child object creation এর উপর dependent এখন যদি আমরা child object কে lazy declare করি তাহলে parent object create এর সময় child object create করবে না। এবং parent free to create object. 
+
 
