@@ -62,5 +62,23 @@ class Person(val name: String, var age: Int) {
 
 :point_right: **Const (Advantage):** no overhead access the variable at runtime.
 
-:point_right: **refied:** কোড compile করার পর Type মুছে/Erase হয়ে যায় কখনো যদি আমাদের Type দরকার হয় compile এর পরে সে ক্ষেত্রে আমরা reified ব্যবহার করতে পারি। [Retain the type of object.]
+:point_right: **refied:** কোড compile করার পর Type মুছে/Erase হয়ে যায় কখনো যদি আমাদের Type দরকার হয় compile এর পরে সে ক্ষেত্রে আমরা reified ব্যবহার করতে পারি। [**Retain the type of object.**]
+
+:point_right: **runBlocking{}:** যদি আমরা ব্যবহার করি তাহলে Dispatcher Ideal অবস্থায় বসে থাকলেও অন্য কোন task করবে না। 
+
+:point_right: **launch{} vs async{}:** **launch{}** returns a job and does not carry any resulting value wheres the **async{}** returns an instance of Deferred<T>, Which has an await function that return result.
+* [**launch** fire and forget]
+* [**async** perform a task and return a result]
+* [**launch** এ Exception হলে app crash করবে।]
+* [**async** এ Exception হলে async drop করে ফেলবে Exception টা অথবা Deferred এ রেখে দিবে আমরা চাইলে handle করতে পারি।]
+
+:point_right: **internal:** internal modifier keyword use করলে অন্য কোন module থেকে access করা যাবে না। 
+
+:point_right: **open:** open modifier আমরা ব্যবহার করতে পারি kotlin এর class, function, variable এ। kotlin এর সকল class by default final কেবল মাত্র open দিলেই সেই class কে আমরা extention/inherit করতে পারবো।**function** এর সাথে open দিলে আমরা সেই function কে override করতে পারবো। এবং **variable** এর সাথে open দিলে আমরা সেই variable কে override করতে পারবো।  
+
+:point_right: **lateinit vs lazy:** **lateinit** মানে আমরা পরে initialize করতে পারবো। lateinit variable এ একটা property আছে isInitialized পরে আমরা এইটা check করে ঐ variable টা ব্যবহার করতে পারি। 
+* lateinit only possible with var.
+* can only used with non-nullable variable.
+* কেবল ব্যবহারের পূর্বে আমাদের দেখে নিতে হবে যে variable টা initialized কিনা ?
+
 
