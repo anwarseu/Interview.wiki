@@ -78,6 +78,6 @@ class Person(val name: String, var age: Int) {
 
 :point_right: **lateinit vs lazy:** 
 
-**lateinit** মানে আমরা পরে initialize করতে পারবো। lateinit variable এ একটা property আছে isInitialized পরে আমরা এইটা check করে ঐ variable টা ব্যবহার করতে পারি। * lateinit only possible with var.* can only used with non-nullable variable.* কেবল ব্যবহারের পূর্বে আমাদের দেখে নিতে হবে যে variable টা initialized কিনা ?
+**lateinit** মানে আমরা পরে initialize করতে পারবো। lateinit variable এ একটা property আছে isInitialized পরে আমরা এইটা check করে ঐ variable টা ব্যবহার করতে পারি। 1. lateinit only possible with var. 2. can only used with non-nullable variable. 3. কেবল ব্যবহারের পূর্বে আমাদের দেখে নিতে হবে যে variable টা initialized কিনা ?
 
 
