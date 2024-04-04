@@ -56,4 +56,11 @@ class Person(val name: String, var age: Int) {
 
 :point_right: **init** block run করে object creation এর সময়। 
 
+:point_right: **Inline Function:** Function call overhead doesn't occur, less overhead and faster program execution.
+* যদি function এ অল্প কোড থাকে তাহলে inline function is good.
+* যদি function এ অনেক কোড থাকে এবং অনেক যায়গায় সে কোড ব্যবহার হয়ে থাকে তাহলে inline is not good.
+
+:point_right: **Const (Advantage):** no overhead access the variable at runtime.
+
+:point_right: **refied:** কোড compile করার পর Type মুছে/Erase হয়ে যায় কখনো যদি আমাদের Type দরকার হয় compile এর পরে সে ক্ষেত্রে আমরা reified ব্যবহার করতে পারি। [Retain the type of object.]
 
