@@ -81,5 +81,10 @@ class Person(val name: String, var age: Int) {
 **lateinit** মানে আমরা পরে initialize করতে পারবো। lateinit variable এ একটা property আছে isInitialized পরে আমরা এইটা check করে ঐ variable টা ব্যবহার করতে পারি। 1. lateinit only possible with var. 2. can only used with non-nullable variable. 3. কেবল ব্যবহারের পূর্বে আমাদের দেখে নিতে হবে যে variable টা initialized কিনা ?
 
 **lazy** আমরা একটা class এর ভিতরে আরেকটা object create করলাম এখন parent class child object creation এর উপর dependent এখন যদি আমরা child object কে lazy declare করি তাহলে parent object create এর সময় child object create করবে না। এবং parent free to create object. 
+1. only go with val.
+2. only initialize যখন আমরা first time access করতে যায়। 
+3. subsequent টাইম এইটা প্রথমবার create করা object টা return করে। 
 
+:point_right: **Dex File** classes.dex one dex file can have maximum of 64k->65536 methods. minimum 21 SDK হলে default ই enabled থাকে multidex.
 
+**Dis Advantage** 1. First time app launching 2. Some time found no class depth found error throw করে। 3. এর মানে হচ্ছে আমাদের দরকারী class first or primary dex file এ নাই।  
