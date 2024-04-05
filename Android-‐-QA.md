@@ -9,7 +9,7 @@
 
 :point_right: Kotlin main goal writing concise.
 
-:point_right: **Functional Interface:** যদি একটা Interface এ যদি একটা abstract method থাকে তাহলে এইটাকে Functional Interface কে বলে। 
+:point_right: **Functional Interface:** যদি একটা Interface এ যদি একটা abstract method থাকে তাহলে এইটাকে Functional Interface বলে। 
 
 :point_right: **SAM:** Single Abstract Method.
 
