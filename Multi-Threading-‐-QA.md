@@ -63,7 +63,7 @@ suspend fun functionName(parameters: Type): ReturnType {
 
 * A cold flow is a type of Kotlin coroutine flow where the data stream is generated for each individual collector.
 * Each time a new collector starts to collect data from a cold flow, it triggers the data source to produce values.
-* Cold flows are typically used for one-to-one communication, where each collector receives its own independent sequence of values.
+* Cold flows are typically used for **one-to-one communication, where each collector receives its own independent sequence of values.**
 * Examples of cold flows include flows generated from sequences, lists, or other sources where data is produced anew for each collector.
 
 :point_right: **Hot Flow:**
