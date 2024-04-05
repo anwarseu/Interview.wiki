@@ -15,6 +15,6 @@
 # Rebase
 মনে করি, remote কিছু code change হয়েছে যা আমার local এ নাই এমতাবস্থায় যদি আমি কোন কিছু push করতে চাই তাহলে error show করবে। 
 সেক্ষেত্রে আমরা Rebase ব্যবহার করতে পারি। 
-1. git pull --rebase origin main
+1. git pull --rebase origin master
 তারপর git commit করে, 
 git push করতে হবে।  
