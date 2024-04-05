@@ -61,16 +61,14 @@ suspend fun functionName(parameters: Type): ReturnType {
 
 :point_right: **Cold Flow:**
 
-* A cold flow is a type of Kotlin coroutine flow where the data stream is generated for each individual collector.
-* Each time a new collector starts to collect data from a cold flow, it triggers the data source to produce values.
-* Cold flows are typically used for **one-to-one communication, where each collector receives its own independent sequence of values.**
-* Examples of cold flows include flows generated from sequences, lists, or other sources where data is produced anew for each collector.
+* It emits data only when there is a collector.
+* It does not store data.
+* It can't have multiple collectors.
 
 :point_right: **Hot Flow:**
-* A hot flow, on the other hand, is a type of coroutine flow where the data stream is shared among multiple collectors.
-* Hot flows emit data independently of collectors. Collectors can join the flow at any time and receive values emitted after they start observing.
-* Hot flows are useful for scenarios where multiple components need to observe the same data stream concurrently.
-* Examples of hot flows include SharedFlow and StateFlow, which allow multiple collectors to receive values concurrently, even if they start observing the flow after values have been emitted.
+* It emits data even when there is no collector.
+* It can store data.
+* It can have multiple collectors.
 
 :point_right: **LiveData:** LiveData is an observable data holder class in Android's Jetpack library. It is used for holding and propagating UI-related data within an Android app. LiveData is lifecycle-aware, meaning it only updates active observers when the lifecycle state of the component owning the LiveData is in the active state. This ensures that UI components only update when they are visible to the user, helping to prevent memory leaks and unnecessary UI updates. LiveData simplifies the communication between components in an Android app and helps developers build more robust and efficient applications.
 
